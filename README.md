@@ -6,7 +6,7 @@
 Here are some ideas to get you started:
 -->
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=dandugula" alt="Chaitanya-D" /> </p>
-- 🌱 I’m currently contributing to vLLM ecosystem.
+- 🌱 I’m currently contributing to the vLLM ecosystem.
 <!--
 - - 🔭 I’m currently working on vLLM and the related ecosystem.
 - - 👯 I’m looking to collaborate on ...
